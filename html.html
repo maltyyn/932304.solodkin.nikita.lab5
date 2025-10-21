@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости — Лабораторная</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <main id="posts"></main>
+
+    <section id="modal" class="overlay">
+        <div class="window">
+            <h2 class="window-title"></h2>
+            <div class="window-text"></div>
+        </div>
+    </section>
+
+    <template id="post-template">
+        <article class="card">
+            <h3 class="card-title"></h3>
+            <p class="card-desc"></p>
+            <button class="card-btn">Подробнее</button>
+        </article>
+    </template>
+
+    <script src="main_js.js"></script>
+</body>
+</html>
